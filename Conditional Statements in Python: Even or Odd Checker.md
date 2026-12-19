@@ -25,3 +25,4 @@ else:
 <img width="872" height="391" alt="image" src="https://github.com/user-attachments/assets/d6c8ecd9-0b04-467c-9c11-2511b5e4a708" />
 
 ## Result
+Thus the python program is executed successfully.
